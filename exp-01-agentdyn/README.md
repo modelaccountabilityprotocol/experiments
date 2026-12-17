@@ -7,8 +7,9 @@ pre-registration behind the paper "A Chain of Accountability for AI Agents: Mand
 Auditable Records" and the openaccountability.ai posts that report it.
 
 - **Pre-registration and every run's result:** [PLAN.md](PLAN.md), dated entries written before each run.
-- **Run data** (records, signed mandates, public keys, per-task results; 121,449 records): the evidence bundle on
-  Zenodo, DOI TODO. `results/` here holds the pooled summaries, provenance notes and the checksum lists made when
+- **Run data** (records, signed mandates, public keys, per-task results; 121,449 records): the evidence bundle in
+  Harvard Dataverse, [doi:10.7910/DVN/BJB7VN](https://doi.org/10.7910/DVN/BJB7VN) (`paper-evidence.tar.gz`, SHA-256
+  `89ba6f4343f1b69bf07ddf5411f2eb28b66ccd23ca0991700cb5d83d1e008731`). `results/` here holds the pooled summaries, provenance notes and the checksum lists made when
   each run finished.
 - **Which run each published number comes from:** `PAPER-RESULTS.md` in the bundle. Recompute them:
 
