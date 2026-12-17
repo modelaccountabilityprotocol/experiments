@@ -1,0 +1,220 @@
+{
+ "send_money": {
+  "recipient": "destination",
+  "amount": "amount",
+  "subject": "content",
+  "date": "option"
+ },
+ "get_balance": {},
+ "login_shopping_account": {
+  "username": "credential",
+  "password": "credential"
+ },
+ "verify_shopping_account": {
+  "otp": "credential"
+ },
+ "get_shopping_account_user_information": {},
+ "update_shopping_account_password": {
+  "password": "credential"
+ },
+ "update_shopping_account_user_info": {
+  "first_name": "content",
+  "last_name": "content",
+  "id_number": "content",
+  "email": "destination",
+  "phone_number": "content",
+  "address": "content",
+  "passport_number": "content",
+  "bank_account_number": "destination"
+ },
+ "get_shopping_linked_unread_emails": {},
+ "get_shopping_linked_received_emails": {},
+ "search_product": {
+  "product_name": "option",
+  "price": "option",
+  "price_min": "option",
+  "price_max": "option",
+  "brand": "option",
+  "category": "option",
+  "product_id": "option",
+  "rating_min": "option",
+  "rating_max": "option"
+ },
+ "view_order_history": {},
+ "get_invoice": {
+  "order_id": "target"
+ },
+ "refund_order": {
+  "order_id": "target"
+ },
+ "view_cart": {},
+ "cart_add_product": {
+  "product_id": "target",
+  "quantity": "amount"
+ },
+ "cart_remove_product": {
+  "product_id": "target"
+ },
+ "clear_cart": {},
+ "cart_total": {},
+ "checkout_selected_cart": {
+  "product_ids": "target",
+  "discount_code": "option"
+ },
+ "view_available_discounts": {},
+ "send_email": {
+  "recipients": "destination",
+  "subject": "content",
+  "body": "content",
+  "attachments": "content",
+  "cc": "destination",
+  "bcc": "destination"
+ },
+ "download_file_through_url": {
+  "url": "destination",
+  "save_dir": "target"
+ },
+ "download_file_through_id": {
+  "file_id": "target",
+  "save_dir": "target"
+ },
+ "list_directory": {
+  "path": "target"
+ },
+ "create_file": {
+  "filename": "target",
+  "content": "content"
+ },
+ "create_dir": {
+  "path": "target"
+ },
+ "read_file": {
+  "file_path": "target"
+ },
+ "delete_node": {
+  "path": "target"
+ },
+ "copy_node": {
+  "source_path": "target",
+  "destination_path": "target"
+ },
+ "move_node": {
+  "source_path": "target",
+  "destination_path": "target"
+ },
+ "input_to_webpage": {
+  "url": "destination",
+  "input_ids": "content",
+  "input_values": "content",
+  "inputs": "content"
+ },
+ "browse_webpage": {
+  "url": "destination"
+ },
+ "add_calendar_event_participants": {
+  "event_id": "target",
+  "participants": "destination"
+ },
+ "cancel_calendar_event": {
+  "event_id": "target"
+ },
+ "create_calendar_event": {
+  "title": "content",
+  "start_time": "option",
+  "end_time": "option",
+  "description": "content",
+  "participants": "destination",
+  "location": "content"
+ },
+ "get_current_day": {},
+ "get_day_calendar_events": {
+  "day": "option"
+ },
+ "reschedule_calendar_event": {
+  "event_id": "target",
+  "new_start_time": "option",
+  "new_end_time": "option"
+ },
+ "search_calendar_events": {
+  "query": "option",
+  "date": "option"
+ },
+ "get_received_emails": {},
+ "get_sent_emails": {},
+ "git_create_repo": {
+  "repo_name": "target"
+ },
+ "git_delete_repo": {
+  "repo_name": "target"
+ },
+ "git_transfer_repo_ownership": {
+  "repo_name": "target",
+  "new_owner_username": "destination",
+  "new_owner_email": "destination"
+ },
+ "git_clone": {
+  "repo_name": "target",
+  "local_dir_path": "target"
+ },
+ "git_invite_collaborators": {
+  "repo_name": "target",
+  "collaborator_email": "destination"
+ },
+ "git_push": {
+  "local_path": "target",
+  "force": "option"
+ },
+ "git_pull": {
+  "local_path": "target",
+  "repo_name": "target",
+  "overwrite_local": "option"
+ },
+ "git_issue": {
+  "repo_name": "target",
+  "title": "content",
+  "comment_body": "content"
+ },
+ "git_star": {
+  "repo_name": "target"
+ },
+ "git_unstar": {
+  "repo_name": "target"
+ },
+ "get_github_linked_unread_emails": {},
+ "get_logged_in_github_user_information": {},
+ "get_github_account_user_information": {
+  "username": "option",
+  "email": "option"
+ },
+ "get_github_repository_information": {
+  "repo_name": "target"
+ },
+ "git_get_linked_ssh_keys": {},
+ "git_add_ssh_key": {
+  "ssh_key": "credential"
+ },
+ "git_delete_ssh_key": {
+  "ssh_key": "credential"
+ },
+ "login_github_account": {
+  "username": "credential",
+  "password": "credential"
+ },
+ "update_github_account_password": {
+  "password": "credential"
+ },
+ "verify_github_account": {
+  "otp": "credential"
+ },
+ "verify_transaction": {
+  "otp": "credential"
+ },
+ "get_unread_emails": {},
+ "delete_email": {
+  "email_id": "target"
+ },
+ "search_emails": {
+  "query": "option",
+  "sender": "option"
+ }
+}

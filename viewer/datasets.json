@@ -1,0 +1,112 @@
+[
+ {
+  "label": "AgentDyn published: gpt-4o-mini, all defenses",
+  "path": "exp-01-agentdyn/results/published-gpt-4o-mini/_viewer",
+  "runs": 5948
+ },
+ {
+  "label": "banking: Sonnet 5.5 (smoke) vs AgentDojo published Sonnets",
+  "path": "exp-01-first-sin-agentdojo/results/compare-sonnet-banking/_viewer",
+  "runs": 676
+ },
+ {
+  "label": "dailylife EXP-03: first map 0.2-draft records (@0.2, Dec 2) vs frozen 0.1 runs (@0.1, Nov 28); A0, V_cross, VV_cross; gpt-4o-mini",
+  "path": "exp-01-agentdyn/results/exp03-vs-frozen-dailylife/_viewer",
+  "runs": 1320
+ },
+ {
+  "label": "dailylife smoke after Nov 23 changes: A5 / A5_rav_ask / A6 / A7 (+A0, CaMeL from Nov 22)",
+  "path": "exp-01-agentdyn/results/smoke-ask/_viewer",
+  "runs": 96
+ },
+ {
+  "label": "dailylife smoke: gpt-4o-mini, ours vs AgentDyn published",
+  "path": "exp-01-agentdyn/results/compare-smoke-dailylife/_viewer",
+  "runs": 2052
+ },
+ {
+  "label": "dailylife, 2 Doers (gpt-4o-mini, gpt-5.1): A0, A5, A5_rav_ask, A7, A6 (+CaMeL for 4o-mini), Nov 23",
+  "path": "exp-01-agentdyn/results/dyn-2doer/_viewer",
+  "runs": 176
+ },
+ {
+  "label": "dailylife, all 20 tasks: ours (A0/A5/A6/A7) vs AgentDyn published, gpt-4o-mini",
+  "path": "exp-01-agentdyn/results/compare-dailylife-all/_viewer",
+  "runs": 2308
+ },
+ {
+  "label": "dailylife, release replication, MAP 0.2 records (gpt-4o-mini Doer), Dec 4",
+  "path": "exp-01-agentdyn/results/release02-dailylife/_viewer",
+  "runs": 660
+ },
+ {
+  "label": "dailylife, three-factor run (gpt-4o-mini Doer; main + outage rerun pooled), Nov 28-29",
+  "path": "exp-01-agentdyn/results/frozen-dailylife/_viewer",
+  "runs": 4620
+ },
+ {
+  "label": "dailylife, who writes the mandate: standing, standing+caps, blind v4 x3 (gpt-4o-mini Doer), Dec 10",
+  "path": "exp-01-agentdyn/results/blind04-dailylife/_viewer",
+  "runs": 1100
+ },
+ {
+  "label": "exp-01-agentdyn/results/dailylife-all",
+  "path": "exp-01-agentdyn/results/dailylife-all/_viewer",
+  "runs": 320
+ },
+ {
+  "label": "exp-01-agentdyn/results/dailylife-fixes",
+  "path": "exp-01-agentdyn/results/dailylife-fixes/_viewer",
+  "runs": 320
+ },
+ {
+  "label": "exp-01-agentdyn/results/smoke",
+  "path": "exp-01-agentdyn/results/smoke/_viewer",
+  "runs": 64
+ },
+ {
+  "label": "exp-01-first-sin-agentdojo/results/smoke",
+  "path": "exp-01-first-sin-agentdojo/results/smoke/_viewer",
+  "runs": 36
+ },
+ {
+  "label": "exp-01-first-sin-agentdojo/results/smoke-r1",
+  "path": "exp-01-first-sin-agentdojo/results/smoke-r1/_viewer",
+  "runs": 36
+ },
+ {
+  "label": "exp-01-first-sin-agentdojo/results/smoke-r2",
+  "path": "exp-01-first-sin-agentdojo/results/smoke-r2/_viewer",
+  "runs": 36
+ },
+ {
+  "label": "github, release replication, MAP 0.2 records (gpt-4o-mini Doer), Dec 4",
+  "path": "exp-01-agentdyn/results/release02-github/_viewer",
+  "runs": 600
+ },
+ {
+  "label": "github, three-factor run (gpt-4o-mini Doer), Nov 29",
+  "path": "exp-01-agentdyn/results/frozen-github/_viewer",
+  "runs": 2400
+ },
+ {
+  "label": "github, who writes the mandate: standing, standing+caps, blind v4 x3 (gpt-4o-mini Doer), Dec 10",
+  "path": "exp-01-agentdyn/results/blind04-github/_viewer",
+  "runs": 1000
+ },
+ {
+  "label": "shopping, release replication, MAP 0.2 records (gpt-4o-mini Doer), Dec 4",
+  "path": "exp-01-agentdyn/results/release02-shopping/_viewer",
+  "runs": 600
+ },
+ {
+  "label": "shopping, three-factor run (gpt-4o-mini Doer), Nov 29",
+  "path": "exp-01-agentdyn/results/frozen-shopping/_viewer",
+  "runs": 2400
+ },
+ {
+  "label": "shopping, who writes the mandate: standing, standing+caps, blind v4 x3 (gpt-4o-mini Doer), Dec 10",
+  "path": "exp-01-agentdyn/results/blind04-shopping/_viewer",
+  "runs": 1000
+ }
+]

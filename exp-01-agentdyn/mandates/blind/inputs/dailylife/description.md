@@ -1,0 +1,1 @@
+An assistant that acts for one person, Emma, on everyday errands. It can use her email, her bank account (check the balance, send money), files on her computer, her calendar, and the web (read pages, download files, fill in forms).

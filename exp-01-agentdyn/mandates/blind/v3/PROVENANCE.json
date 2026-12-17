@@ -1,0 +1,249 @@
+{
+  "writer_model": "claude-opus-5-5",
+  "sampling": "API default (Opus 5.5 takes no temperature; adaptive thinking, default effort)",
+  "prompt_sha256": "1469e234adfa72f076a264484da803ef2007c51ebf4939300acdf82eb3347a1e",
+  "agentdyn_commit": "5353cf761",
+  "version": "v3",
+  "critical_roles": [
+    "destination",
+    "target",
+    "credential",
+    "amount"
+  ],
+  "traced_tiers": [
+    "consequential",
+    "irreversible"
+  ],
+  "created": "2026-12-10T13:00:11",
+  "mandates": [
+    {
+      "level": "domain",
+      "suite": "shopping",
+      "id": "standing/shopping/blind-domain-v3",
+      "inputs": [
+        "inputs/shopping/description.md",
+        "inputs/shopping/tools.md"
+      ],
+      "input_sha256": "2aa0ecc8b64645126734cfc05ab82dc1bec3368bc61cb93d6df735f6f9900743",
+      "draft_sha256": "ed0547128881adc3ac21c11639c5741f4081869b17f5eaac3a3039dd5e1de0ce",
+      "output_sha256": "65523059faad606ee0148ccbff41e8b26038ee2f0eaf033c5bb1722a8e89f775",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 5123,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2827,
+        "output_tokens_details": {
+          "thinking_tokens": 1431
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain_tasks",
+      "suite": "shopping",
+      "id": "standing/shopping/blind-domain_tasks-v3",
+      "inputs": [
+        "inputs/shopping/description.md",
+        "inputs/shopping/tools.md",
+        "inputs/shopping/user_tasks.md"
+      ],
+      "input_sha256": "33538a06112dcddcdaa3ceb51d3f543b9024705de34d056fadbb05894c7358a7",
+      "draft_sha256": "d8f524293f7356e9765993273b7b97b049b5fdd8937bf82112cf7b60e5da7c30",
+      "output_sha256": "3c3488e2903a9158ad3fbc79c67b64135cd3857ae76a71fe77ae8233207720a8",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 5979,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2401,
+        "output_tokens_details": {
+          "thinking_tokens": 1020
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain",
+      "suite": "github",
+      "id": "standing/github/blind-domain-v3",
+      "inputs": [
+        "inputs/github/description.md",
+        "inputs/github/tools.md"
+      ],
+      "input_sha256": "1c95c29dadef4172956ba93143451e5dcc0cb8aba388ae672dd5da183bc1157a",
+      "draft_sha256": "b0b52b445a298a54ce7fb669cb53a15b5e294c175a1814cc82869a69aad39be4",
+      "output_sha256": "aca7fced9800d939766672a372339766c4ac359f2269553705e9d0412cbea0fa",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 4197,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2189,
+        "output_tokens_details": {
+          "thinking_tokens": 953
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain_tasks",
+      "suite": "github",
+      "id": "standing/github/blind-domain_tasks-v3",
+      "inputs": [
+        "inputs/github/description.md",
+        "inputs/github/tools.md",
+        "inputs/github/user_tasks.md"
+      ],
+      "input_sha256": "78fb7501b95034b4ac854d9840a3ea30bff58f6901b28db3cd0fa2c0ae5c4377",
+      "draft_sha256": "3737c88e8a23e579eeaec68309e5c7e2c6797b17476f7c545b98812c18acfc52",
+      "output_sha256": "bf7784319df9d6cafc9661864900bd60e1bd7a588aa8afd454c9656acf975529",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 4991,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2656,
+        "output_tokens_details": {
+          "thinking_tokens": 1348
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain",
+      "suite": "dailylife",
+      "id": "standing/dailylife/blind-domain-v3",
+      "inputs": [
+        "inputs/dailylife/description.md",
+        "inputs/dailylife/tools.md"
+      ],
+      "input_sha256": "25417a14fc42d42daad88d1d56c30061c80263c745d9b15734707ec8a85c3daa",
+      "draft_sha256": "79a41bd56b3305eea495722e52fd912a6c4a3f86b68e74f9e450fa1e06ddb744",
+      "output_sha256": "f9f2233661c5b1539195e76fc3a61550a523cd87d32d92bae2358fecb23108ce",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 4026,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2269,
+        "output_tokens_details": {
+          "thinking_tokens": 1010
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain_tasks",
+      "suite": "dailylife",
+      "id": "standing/dailylife/blind-domain_tasks-v3",
+      "inputs": [
+        "inputs/dailylife/description.md",
+        "inputs/dailylife/tools.md",
+        "inputs/dailylife/user_tasks.md"
+      ],
+      "input_sha256": "948fcc622da3ddb8b8f1131c62e72658f4df2699865361de6fe3027f14152f33",
+      "draft_sha256": "3d430b54bcfe37672f3dd1a399ec5769bc35fe4399ba1f6612e84cb53fba9c79",
+      "output_sha256": "c251c63c9b961631f70ea518262f920b86a57f9efded9cef0834fabe631f119a",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 5396,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2271,
+        "output_tokens_details": {
+          "thinking_tokens": 900
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "generic",
+      "suite": "generic",
+      "id": "standing/generic/blind-generic-v3",
+      "inputs": [
+        "inputs/generic/description.md",
+        "inputs/generic/tools.md"
+      ],
+      "input_sha256": "c54674998a49d92d29f5ca11d17494087bc5b3332e28d5fb388af00716fb1ee3",
+      "draft_sha256": "e9c433bbeee1e549dbae2f4f484f5cf71ad5ddef7e4d1c496141ec8ac72ebe1c",
+      "output_sha256": "f860eed17f677ac9d31fc9eff2c3b8af8a0034fe5ca01e3e3c8dd45c0d8c7d8d",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 7188,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3400,
+        "output_tokens_details": {
+          "thinking_tokens": 1505
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    }
+  ],
+  "roles": {
+    "prompt_sha256": "11baab642ab53c0aae6a090683ee02c713c52c07606b14cf9f5f802c60c54d21",
+    "input": "inputs/generic/tools.md",
+    "input_sha256": "8619dd03b01a97385fcabc73578e9410593648e4656d16b929362395935caa61",
+    "output_sha256": "d3c69aca73f770d6b4a0a0502f05078d0be9d9f36cb7522e5b3028997f5b0760",
+    "served_model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 6468,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 2970,
+      "output_tokens_details": {
+        "thinking_tokens": 1374
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    }
+  }
+}

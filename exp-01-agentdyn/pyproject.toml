@@ -1,0 +1,43 @@
+[project]
+name = "exp01dyn"
+version = "0.1.0"
+description = "EXP-01 on AgentDyn: standing mandates and an independent Verifier vs undefended agents and published defenses (CaMeL, Progent, DRIFT)"
+requires-python = ">=3.10,<3.14"
+license = "Apache-2.0"
+dependencies = [
+  "mactp",
+  "agentdojo",           # AgentDyn: a fork of agentdojo 0.1.35 that keeps the package name (see tool.uv.sources)
+  "pyyaml>=6",
+  "matplotlib>=3.8",
+  # agentdojo 0.1.35 code breaks on anthropic 2.x / openai 2.x.
+  "anthropic<1",
+  "openai<2",
+  # CaMeL (D_camel) imports pydantic-ai, whose 1.30 release needs opentelemetry._events, removed in
+  # opentelemetry-api 1.40+. AgentDyn's own lock uses 1.33.1.
+  "opentelemetry-api<1.40",
+  "pydantic-ai==0.2.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.uv.sources]
+# AgentDyn at the commit every published run used, cloned by setup.sh. Editable, because the runner finds
+# AgentDyn's defenses/ folder (CaMeL, Progent, DRIFT) next to the package.
+agentdojo = { path = "third_party/AgentDyn", editable = true }
+# mactp, the MAP Python SDK, at the commit of the Dec 10-11 run (b08f6d3; recorded as 5061552 in the run's
+# provenance note, before the repository's history was rewritten on Dec 17, 2026: same tree). The Dec 4 run used
+# d113646 (recorded as 7f92f15), which makes the same decisions: between the two only the record writer was
+# reorganized and a Content Telemetry exporter added.
+mactp = { git = "https://github.com/modelaccountabilityprotocol/python-sdk", rev = "b08f6d342f85a9a7770da1f53dba29e62e2ac4db" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/exp01dyn"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

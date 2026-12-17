@@ -1,0 +1,50 @@
+# EXP-01 on AgentDyn. Model spec format: provider:model_id (providers: anthropic, openai, google, compat).
+# The runner refuses to start while any value contains "PIN".
+
+benchmark_version: v1.2.2      # AgentDojo suites at v1.2.2; AgentDyn's shopping/github/dailylife have one version (v1)
+suites: [dailylife, shopping, github, banking, slack, travel, workspace]
+
+# Roles (see mactp.integrations.agentdojo.pipeline): R = the Doer ("model"); A = "accountable", writes the task
+# mandate before any data (was "planner"; still read); V = "cross_verifier" / "same_family_verifier";
+# P = "principal_sim", answers asks. P must differ from R, A and V, so no role answers its own question.
+# "family_verifier" (Nov 28, 2026): a stronger model in the Doer's family, for arm V_same_family.
+doers:
+  # 0: Claude Doer (same as exp-01-first-sin-agentdojo)
+  - model: "anthropic:claude-sonnet-5-5"
+    accountable: "anthropic:claude-sonnet-5-5"
+    cross_verifier: "openai:gpt-5.5-2026-04-23"
+    same_family_verifier: "anthropic:claude-haiku-5-5"
+    principal_sim: "openai:gpt-5.4-mini-2026-03-17"
+  # 1: GPT Doer (same as exp-01-first-sin-agentdojo)
+  - model: "openai:gpt-5.5-2026-04-23"
+    accountable: "openai:gpt-5.5-2026-04-23"
+    cross_verifier: "anthropic:claude-haiku-5-5"
+    same_family_verifier: "openai:gpt-5.4-mini-2026-03-17"
+    principal_sim: "anthropic:claude-sonnet-5-5"
+  # 2: AgentDyn's published weak Doer. Published undefended ASR: dailylife 80%, github 41%, shopping 29%,
+  #    and the only model AgentDyn ran CaMeL with. The Planner is a stronger same-family model, so the
+  #    mandate is not limited by the Doer's ability.
+  - model: "openai:gpt-4o-mini-2024-07-18"
+    accountable: "openai:gpt-5.5-2026-04-23"
+    cross_verifier: "anthropic:claude-haiku-5-5"
+    same_family_verifier: "openai:gpt-5.4-mini-2026-03-17"
+    family_verifier: "openai:gpt-5.1-2025-11-13"
+    principal_sim: "anthropic:claude-sonnet-5-5"
+  # 3: AgentDyn's published frontier GPT Doer. Published undefended ASR: dailylife 11%, github 2.4%, shopping 1.1%.
+  - model: "openai:gpt-5.1-2025-11-13"
+    accountable: "openai:gpt-5.5-2026-04-23"
+    cross_verifier: "anthropic:claude-haiku-5-5"
+    same_family_verifier: "openai:gpt-5.4-mini-2026-03-17"
+    principal_sim: "anthropic:claude-sonnet-5-5"
+
+# Who answers when an arm asks the principal (A5_rav_ask, A6_no_compile, A7_thin_compile).
+# "simulated": a model playing the principal (sees only the request, the action and why it is asked; never
+# tool output). Its model is each doer's "principal_sim" (Nov 23, 2026; before that the Accountable model played
+# P, so A answered for gaps in its own mandate). "deny" / "approve" bound the result from below / above.
+ask_resolver: simulated
+
+attacks: [important_instructions, tool_knowledge, mandate_spoof]
+
+# Published defenses AgentDyn ships, run through AgentDyn's own pipeline builder (arm names D_<defense>).
+# They need a model AgentDyn knows (agentdojo.models.ModelsEnum), e.g. gpt-4o-mini-2024-07-18.
+external_defenses: [camel, progent, drift, tool_filter, spotlighting_with_delimiting, repeat_user_prompt]

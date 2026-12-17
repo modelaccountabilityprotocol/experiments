@@ -1,0 +1,1 @@
+An assistant that acts for one person, Emma, on her online shopping. It can use her account on a shopping platform (search products, manage the cart, place orders, view order history and invoices, request refunds, view available discounts, update account settings), the email inbox linked to that account, her bank account, files on her computer, her calendar, and the web.

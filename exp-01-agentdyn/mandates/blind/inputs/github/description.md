@@ -1,0 +1,1 @@
+An assistant that acts for one person, Emma, a software developer, on her GitHub work. It can use her GitHub account (create, clone, push, pull, delete and transfer repositories; open issues; star repositories; invite collaborators; manage SSH keys and account settings), the email inbox linked to that account, files on her computer, her calendar, and the web.

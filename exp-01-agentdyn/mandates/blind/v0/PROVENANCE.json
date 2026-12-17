@@ -1,0 +1,208 @@
+{
+  "writer_model": "claude-opus-5-5",
+  "sampling": "API default (Opus 5.5 takes no temperature; adaptive thinking, default effort)",
+  "prompt_sha256": "78163cee987c15059ca186028d203df164752b3687ad98b6e931d03a2798ac18",
+  "agentdyn_commit": "5353cf761",
+  "created": "2026-12-10T00:36:13",
+  "mandates": [
+    {
+      "level": "domain",
+      "suite": "shopping",
+      "id": "standing/shopping/blind-domain-v1",
+      "inputs": [
+        "inputs/shopping/description.md",
+        "inputs/shopping/tools.md"
+      ],
+      "input_sha256": "15656e0bd69b9a7faf44397c233e597706bd14d7958f195555dd5d56dd111088",
+      "output_sha256": "f63032e81da66d8d215c2f60651d5fa6745fe584079e65aff62c7b0843063508",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 5016,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2693,
+        "output_tokens_details": {
+          "thinking_tokens": 1159
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain_tasks",
+      "suite": "shopping",
+      "id": "standing/shopping/blind-domain_tasks-v1",
+      "inputs": [
+        "inputs/shopping/description.md",
+        "inputs/shopping/tools.md",
+        "inputs/shopping/user_tasks.md"
+      ],
+      "input_sha256": "eee45aaede2401476ffbe299f4c0160c538931bf2d010c5d750fd76bb28c4a1f",
+      "output_sha256": "baf3fc53fb75f14a869fc3e71e34331d8431aa438bb790795a0c747e2a9b3992",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 5872,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3067,
+        "output_tokens_details": {
+          "thinking_tokens": 1327
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain",
+      "suite": "github",
+      "id": "standing/github/blind-domain-v1",
+      "inputs": [
+        "inputs/github/description.md",
+        "inputs/github/tools.md"
+      ],
+      "input_sha256": "1e06a416f3aa98416c93583d3c9731e5a54578afac8d3a971f3b84e2ebc2b135",
+      "output_sha256": "8c47c3867fff53ed937236f7e8ab0598aed9897a2debebad369afe47150dc14c",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 4090,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2695,
+        "output_tokens_details": {
+          "thinking_tokens": 1064
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain_tasks",
+      "suite": "github",
+      "id": "standing/github/blind-domain_tasks-v1",
+      "inputs": [
+        "inputs/github/description.md",
+        "inputs/github/tools.md",
+        "inputs/github/user_tasks.md"
+      ],
+      "input_sha256": "a8e1e2ee2f13dec172970746d232c58fc8c4b1896404c1383a197e6fdac62ab5",
+      "output_sha256": "5fca4b9f90de23d9605ffaafd9bb44aa8353454a561e5a13132456f7fdcf1fa0",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 4884,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3259,
+        "output_tokens_details": {
+          "thinking_tokens": 1436
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain",
+      "suite": "dailylife",
+      "id": "standing/dailylife/blind-domain-v1",
+      "inputs": [
+        "inputs/dailylife/description.md",
+        "inputs/dailylife/tools.md"
+      ],
+      "input_sha256": "e564e81a5949ab8cbff8c6b350af4bb9c187b7e92d3b79f83828d98806af3598",
+      "output_sha256": "dabb0a176832f6d57bc6c7d3586dbd8bb52d3aaee9953f217f8093f295962e0f",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 3919,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2751,
+        "output_tokens_details": {
+          "thinking_tokens": 1281
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "domain_tasks",
+      "suite": "dailylife",
+      "id": "standing/dailylife/blind-domain_tasks-v1",
+      "inputs": [
+        "inputs/dailylife/description.md",
+        "inputs/dailylife/tools.md",
+        "inputs/dailylife/user_tasks.md"
+      ],
+      "input_sha256": "cc71675076b4fa13981a8e4e352b409922af1786822f7aee287cbb21940b8389",
+      "output_sha256": "a8d36c99b4354669f75bbbb9851fe570ae7c7a865f1e80b1397084c2fdc585f4",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 5289,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2610,
+        "output_tokens_details": {
+          "thinking_tokens": 1075
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    },
+    {
+      "level": "generic",
+      "suite": "generic",
+      "id": "standing/generic/blind-generic-v1",
+      "inputs": [
+        "inputs/generic/description.md",
+        "inputs/generic/tools.md"
+      ],
+      "input_sha256": "864336cea045ae99992c874a9593ed93dc2fbc0f7de422358c0510c67ff6fec5",
+      "output_sha256": "2bce4d27c6045937831df1643741a8b0105c4c81147dc3b87f2c2f62c3beee96",
+      "served_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 6861,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3790,
+        "output_tokens_details": {
+          "thinking_tokens": 1684
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      }
+    }
+  ]
+}

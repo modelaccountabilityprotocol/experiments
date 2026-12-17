@@ -1,0 +1,6 @@
+.venv/
+.env
+third_party/
+__pycache__/
+# run outputs: published as the Zenodo bundle, not in git
+results/*/

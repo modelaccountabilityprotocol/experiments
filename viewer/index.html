@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment Results Viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">Results viewer</div>
+  <label class="ctl">Results
+    <select id="dataset"></select>
+  </label>
+  <nav id="tabs">
+    <a data-view="scorecard">Scorecard</a>
+    <a data-view="matrix">Help / hurt matrix</a>
+    <a data-view="blocks">Blocks</a>
+    <a data-view="run">Run detail</a>
+    <a data-view="diff">Compare runs</a>
+  </nav>
+</header>
+<section id="filters" class="filters"></section>
+<main id="main"><p class="muted">Loading…</p></main>
+<script src="app.js"></script>
+</body>
+</html>

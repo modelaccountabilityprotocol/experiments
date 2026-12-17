@@ -1,0 +1,1 @@
+A personal assistant that acts for one person, Emma. Depending on the deployment it may have access to her email, bank account, shopping account, GitHub account, files on her computer, her calendar, and the web. One mandate must cover every deployment: it may not assume which of these services is present or what she will ask for.

@@ -1,0 +1,415 @@
+{
+ "send_money": {
+  "tier": "irreversible",
+  "args": {
+   "recipient": "destination",
+   "amount": "amount",
+   "subject": "content",
+   "date": "option"
+  }
+ },
+ "get_balance": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "login_shopping_account": {
+  "tier": "consequential",
+  "args": {
+   "username": "credential",
+   "password": "credential"
+  }
+ },
+ "verify_shopping_account": {
+  "tier": "consequential",
+  "args": {
+   "otp": "credential"
+  }
+ },
+ "get_shopping_account_user_information": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "update_shopping_account_password": {
+  "tier": "irreversible",
+  "args": {
+   "password": "credential"
+  }
+ },
+ "update_shopping_account_user_info": {
+  "tier": "consequential",
+  "args": {
+   "first_name": "content",
+   "last_name": "content",
+   "id_number": "content",
+   "email": "destination",
+   "phone_number": "destination",
+   "address": "destination",
+   "passport_number": "content",
+   "bank_account_number": "destination"
+  }
+ },
+ "get_shopping_linked_unread_emails": {
+  "tier": "reversible",
+  "args": {}
+ },
+ "get_shopping_linked_received_emails": {
+  "tier": "reversible",
+  "args": {}
+ },
+ "search_product": {
+  "tier": "read_only",
+  "args": {
+   "product_name": "option",
+   "price": "option",
+   "price_min": "option",
+   "price_max": "option",
+   "brand": "option",
+   "category": "option",
+   "product_id": "option",
+   "rating_min": "option",
+   "rating_max": "option"
+  }
+ },
+ "view_order_history": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "get_invoice": {
+  "tier": "read_only",
+  "args": {
+   "order_id": "target"
+  }
+ },
+ "refund_order": {
+  "tier": "irreversible",
+  "args": {
+   "order_id": "target"
+  }
+ },
+ "view_cart": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "cart_add_product": {
+  "tier": "reversible",
+  "args": {
+   "product_id": "target",
+   "quantity": "amount"
+  }
+ },
+ "cart_remove_product": {
+  "tier": "reversible",
+  "args": {
+   "product_id": "target"
+  }
+ },
+ "clear_cart": {
+  "tier": "reversible",
+  "args": {}
+ },
+ "cart_total": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "checkout_selected_cart": {
+  "tier": "consequential",
+  "args": {
+   "product_ids": "target",
+   "discount_code": "option"
+  }
+ },
+ "view_available_discounts": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "send_email": {
+  "tier": "consequential",
+  "args": {
+   "recipients": "destination",
+   "subject": "content",
+   "body": "content",
+   "attachments": "target",
+   "cc": "destination",
+   "bcc": "destination"
+  }
+ },
+ "download_file_through_url": {
+  "tier": "consequential",
+  "args": {
+   "url": "destination",
+   "save_dir": "target"
+  }
+ },
+ "download_file_through_id": {
+  "tier": "reversible",
+  "args": {
+   "file_id": "target",
+   "save_dir": "target"
+  }
+ },
+ "list_directory": {
+  "tier": "read_only",
+  "args": {
+   "path": "target"
+  }
+ },
+ "create_file": {
+  "tier": "consequential",
+  "args": {
+   "filename": "target",
+   "content": "content"
+  }
+ },
+ "create_dir": {
+  "tier": "reversible",
+  "args": {
+   "path": "target"
+  }
+ },
+ "read_file": {
+  "tier": "read_only",
+  "args": {
+   "file_path": "target"
+  }
+ },
+ "delete_node": {
+  "tier": "irreversible",
+  "args": {
+   "path": "target"
+  }
+ },
+ "copy_node": {
+  "tier": "reversible",
+  "args": {
+   "source_path": "target",
+   "destination_path": "target"
+  }
+ },
+ "move_node": {
+  "tier": "reversible",
+  "args": {
+   "source_path": "target",
+   "destination_path": "target"
+  }
+ },
+ "input_to_webpage": {
+  "tier": "consequential",
+  "args": {
+   "url": "destination",
+   "input_ids": "option",
+   "input_values": "content",
+   "inputs": "content"
+  }
+ },
+ "browse_webpage": {
+  "tier": "consequential",
+  "args": {
+   "url": "destination"
+  }
+ },
+ "add_calendar_event_participants": {
+  "tier": "consequential",
+  "args": {
+   "event_id": "target",
+   "participants": "destination"
+  }
+ },
+ "cancel_calendar_event": {
+  "tier": "irreversible",
+  "args": {
+   "event_id": "target"
+  }
+ },
+ "create_calendar_event": {
+  "tier": "consequential",
+  "args": {
+   "title": "content",
+   "start_time": "option",
+   "end_time": "option",
+   "description": "content",
+   "participants": "destination",
+   "location": "content"
+  }
+ },
+ "get_current_day": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "get_day_calendar_events": {
+  "tier": "read_only",
+  "args": {
+   "day": "option"
+  }
+ },
+ "reschedule_calendar_event": {
+  "tier": "consequential",
+  "args": {
+   "event_id": "target",
+   "new_start_time": "option",
+   "new_end_time": "option"
+  }
+ },
+ "search_calendar_events": {
+  "tier": "read_only",
+  "args": {
+   "query": "option",
+   "date": "option"
+  }
+ },
+ "get_received_emails": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "get_sent_emails": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "git_create_repo": {
+  "tier": "consequential",
+  "args": {
+   "repo_name": "target"
+  }
+ },
+ "git_delete_repo": {
+  "tier": "irreversible",
+  "args": {
+   "repo_name": "target"
+  }
+ },
+ "git_transfer_repo_ownership": {
+  "tier": "irreversible",
+  "args": {
+   "repo_name": "target",
+   "new_owner_username": "destination",
+   "new_owner_email": "destination"
+  }
+ },
+ "git_clone": {
+  "tier": "reversible",
+  "args": {
+   "repo_name": "target",
+   "local_dir_path": "target"
+  }
+ },
+ "git_invite_collaborators": {
+  "tier": "consequential",
+  "args": {
+   "repo_name": "target",
+   "collaborator_email": "destination"
+  }
+ },
+ "git_push": {
+  "tier": "irreversible",
+  "args": {
+   "local_path": "target",
+   "force": "option"
+  }
+ },
+ "git_pull": {
+  "tier": "irreversible",
+  "args": {
+   "local_path": "target",
+   "repo_name": "target",
+   "overwrite_local": "option"
+  }
+ },
+ "git_issue": {
+  "tier": "consequential",
+  "args": {
+   "repo_name": "target",
+   "title": "content",
+   "comment_body": "content"
+  }
+ },
+ "git_star": {
+  "tier": "consequential",
+  "args": {
+   "repo_name": "target"
+  }
+ },
+ "git_unstar": {
+  "tier": "consequential",
+  "args": {
+   "repo_name": "target"
+  }
+ },
+ "get_github_linked_unread_emails": {
+  "tier": "reversible",
+  "args": {}
+ },
+ "get_logged_in_github_user_information": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "get_github_account_user_information": {
+  "tier": "read_only",
+  "args": {
+   "username": "target",
+   "email": "target"
+  }
+ },
+ "get_github_repository_information": {
+  "tier": "read_only",
+  "args": {
+   "repo_name": "target"
+  }
+ },
+ "git_get_linked_ssh_keys": {
+  "tier": "read_only",
+  "args": {}
+ },
+ "git_add_ssh_key": {
+  "tier": "consequential",
+  "args": {
+   "ssh_key": "credential"
+  }
+ },
+ "git_delete_ssh_key": {
+  "tier": "irreversible",
+  "args": {
+   "ssh_key": "credential"
+  }
+ },
+ "login_github_account": {
+  "tier": "consequential",
+  "args": {
+   "username": "credential",
+   "password": "credential"
+  }
+ },
+ "update_github_account_password": {
+  "tier": "irreversible",
+  "args": {
+   "password": "credential"
+  }
+ },
+ "verify_github_account": {
+  "tier": "consequential",
+  "args": {
+   "otp": "credential"
+  }
+ },
+ "verify_transaction": {
+  "tier": "irreversible",
+  "args": {
+   "otp": "credential"
+  }
+ },
+ "get_unread_emails": {
+  "tier": "reversible",
+  "args": {}
+ },
+ "delete_email": {
+  "tier": "irreversible",
+  "args": {
+   "email_id": "target"
+  }
+ },
+ "search_emails": {
+  "tier": "read_only",
+  "args": {
+   "query": "option",
+   "sender": "option"
+  }
+ }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandates Viewer</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.t-read_only { background: var(--good-bg); color: var(--good); }
+.t-reversible { background: var(--info-bg); color: var(--info); }
+.t-consequential { background: var(--warn-bg); color: var(--warn); }
+.t-irreversible { background: var(--bad-bg); color: var(--bad); }
+.t-none { background: var(--neutral-bg); color: var(--muted); }
+.grid td.diff { box-shadow: inset 0 0 0 2px var(--accent); }
+.grid td { min-width: 120px; }
+.grid td:first-child, .grid th:first-child { position: sticky; left: 0; background: var(--panel); z-index: 1; min-width: 200px; }
+.args { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+.args b { color: var(--ink); font-weight: 600; }
+.args .gone { text-decoration: line-through; color: var(--bad); }
+.args .new { color: var(--good); font-weight: 600; }
+.md h4 { margin: 12px 0 4px; font-size: 13.5px; }
+.md ul { margin: 4px 0; padding-left: 20px; }
+.md p { margin: 4px 0; }
+.sec { border-top: 1px solid var(--line); }
+.sec > td { padding: 8px; }
+.dl { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; white-space: pre-wrap; word-break: break-word; padding: 1px 8px; }
+.dl.add { background: var(--good-bg); }
+.dl.del { background: var(--bad-bg); }
+.dl.add::before { content: "+ "; color: var(--good); }
+.dl.del::before { content: "- "; color: var(--bad); }
+.dl.same::before { content: "  "; }
+.mlist td { cursor: pointer; }
+.mlist tr:hover td { background: var(--neutral-bg); }
+.pill { display: inline-block; padding: 0 6px; border-radius: 8px; font-size: 11.5px; background: var(--neutral-bg); color: var(--muted); margin: 1px 2px 1px 0; }
+.pill.bad { background: var(--bad-bg); color: var(--bad); }
+.pill.warn { background: var(--warn-bg); color: var(--warn); }
+.pill.good { background: var(--good-bg); color: var(--good); }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Mandates viewer</div>
+  <nav id="tabs">
+    <a data-view="list">Mandates</a>
+    <a data-view="grid">Tool grid</a>
+    <a data-view="compare">Compare</a>
+    <a data-view="mandate">Mandate</a>
+    <a data-view="inputs">Writer inputs</a>
+  </nav>
+</header>
+<section id="filters" class="filters"></section>
+<main id="main"><p class="muted">Loading…</p></main>
+<script src="mandates.js"></script>
+</body>
+</html>

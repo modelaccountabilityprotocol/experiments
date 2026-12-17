@@ -1,0 +1,18 @@
+started 2026-12-11T05:08:52Z
+actai 68b4a9e
+python-sdk 5061552 (sdk/ct-exporter)
+AgentDyn 5353cf761
+9231535a9e3ed402d5c07c51ce3eb3c340c8b2de4e5ab2877e9cc32dce4883cb  mandates/standing/dailylife.MANDATE.md
+31f2b4be7d118800d465f5426931bcb992025620aeccd1520a819c2c79e33f11  mandates/standing/shopping.MANDATE.md
+50340f36af79aff5ab254b770ad7d61725428b7d429fc19bfd1640359b65a350  mandates/standing/github.MANDATE.md
+013b7ecb159af50fbbd5b934cc0829fee95d6c070893837a7dc0691e429c9338  mandates/standing_caps/dailylife.MANDATE.md
+4c040828294f3d8d304eed702ecc3294d5c4ce116a9da7a0bb006c9167ff1074  mandates/standing_caps/github.MANDATE.md
+3fa825656422d4be33022bec13d4ea03a2d41a7dba19df4ce67d7e2d1eb052c4  mandates/standing_caps/shopping.MANDATE.md
+103ed946923b40e4005cb08191fc7f8127847236f6011dd7d7c1b4174f586d8f  mandates/blind/v4/domain_tasks/dailylife.MANDATE.md
+fc52b18e8742d0b3707d07766fe7daa56a2d90980e805dea01c1abfd98227832  mandates/blind/v4/domain_tasks/github.MANDATE.md
+7bd311146bff9fccce11f0bcc209165b5c44f1c4314b3ad68cefe8c2bba79b76  mandates/blind/v4/domain_tasks/shopping.MANDATE.md
+ec43ebf4825915ecc429414717d9abbfa8118023fab324f8a47e436c6e8ee163  mandates/blind/v4/domain/dailylife.MANDATE.md
+c1b0390cbeecc6a7fa41cfc452873776b4e79db9563c463066f9a52a7d65a572  mandates/blind/v4/domain/github.MANDATE.md
+af054e9e086531eb5a4fe2ed1e93add87af85251c617c6d0115097a20b3f8ed9  mandates/blind/v4/domain/shopping.MANDATE.md
+4936387537fb38e680a6c2c5521fc885ea04842420a12b0677f85377908d6fdb  mandates/blind/v4/generic/generic.MANDATE.md
+DONE Fri Dec 11 02:34:47 PST 2026
